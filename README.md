@@ -2,6 +2,8 @@
 
 **A bilingual event calendar for a go-to-market team, researched and vetted by AI every week and published only after a human approves it.**
 
+**Live demo:** [eventradar-three.vercel.app](https://eventradar-three.vercel.app/)
+
 ![EventRadar calendar](docs/calendar-en.png)
 
 > This repository is a white-labeled case study. The original was built for a B2B startup; its name, branding and data have been removed. Every event, organizer and link in the demo is fictional (links point to `example.org`).
