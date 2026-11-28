@@ -1,0 +1,461 @@
+{
+  "updated": "2026-11-27",
+  "demo": true,
+  "regions": [
+    {
+      "id": "colombia",
+      "label": {
+        "en": "Colombia",
+        "es": "Colombia"
+      }
+    },
+    {
+      "id": "bay_area",
+      "label": {
+        "en": "Bay Area, California",
+        "es": "Bay Area, California"
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "hr",
+      "label": {
+        "en": "HR & Talent",
+        "es": "RR. HH. y talento"
+      }
+    },
+    {
+      "id": "bpo",
+      "label": {
+        "en": "BPO & CX",
+        "es": "BPO y CX"
+      }
+    },
+    {
+      "id": "tech",
+      "label": {
+        "en": "Tech talent",
+        "es": "Talento tech"
+      }
+    }
+  ],
+  "notes": {
+    "colombia:bpo": {
+      "en": "Only one BPO event with a published date before mid-January. Two association events from last year have not announced dates yet.",
+      "es": "Solo hay un evento de BPO con fecha publicada antes de mediados de enero. Dos eventos gremiales del año pasado aún no anuncian fecha."
+    },
+    "colombia:tech": {
+      "en": "Most December hackathons have not published dates yet, so this list is short.",
+      "es": "La mayoría de hackatones de diciembre aún no publican fecha, así que la lista es corta."
+    },
+    "bay_area:bpo": {
+      "en": "BPO events in the Bay Area are rare; consider skipping this category for this region.",
+      "es": "Los eventos de BPO en el Bay Area son escasos; se puede omitir esta categoría para esta región."
+    }
+  },
+  "events": [
+    {
+      "id": "cx-operations-meetup-2026-12-02",
+      "region": "bay_area",
+      "category": "bpo",
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "url": "https://example.org/events/cx-operations-meetup",
+      "verified": true,
+      "fit_score": 66,
+      "en": {
+        "name": "CX Operations Meetup",
+        "tags": [
+          "In person",
+          "Oakland, CA",
+          "Free"
+        ],
+        "when": "6:00 p.m. to 8:00 p.m. Pacific",
+        "where": "Oakland, CA. Organized by a fictional customer-experience community.",
+        "focus": "Evening meetup for support and CX operations managers.",
+        "cost": "Free.",
+        "why": "Smaller audience, mostly in-house support teams rather than BPOs, so the fit is moderate. (inference)",
+        "action": "Attend only if someone is already in the Bay Area that week.",
+        "source": "Organizer's official page, checked on the refresh date."
+      },
+      "es": {
+        "name": "Meetup de operaciones CX",
+        "tags": [
+          "Presencial",
+          "Oakland, CA",
+          "Gratis"
+        ],
+        "when": "De 6:00 p. m. a 8:00 p. m., hora del Pacífico",
+        "where": "Oakland, CA. Organiza una comunidad ficticia de experiencia de cliente.",
+        "focus": "Encuentro nocturno para gerentes de operaciones de soporte y CX.",
+        "cost": "Gratis.",
+        "why": "Público más pequeño y en su mayoría equipos de soporte internos, no BPO, así que la afinidad es media. (inferencia)",
+        "action": "Asistir solo si alguien ya está en el Bay Area esa semana.",
+        "source": "Página oficial del organizador, consultada en la fecha de actualización."
+      }
+    },
+    {
+      "id": "hr-tech-breakfast-2026-12-03",
+      "region": "colombia",
+      "category": "hr",
+      "start": "2026-12-03",
+      "end": "2026-12-03",
+      "url": "https://example.org/events/hr-tech-breakfast",
+      "verified": false,
+      "fit_score": 74,
+      "en": {
+        "name": "HR Tech Breakfast Medellín",
+        "tags": [
+          "In person",
+          "Medellín",
+          "Invite only"
+        ],
+        "when": "7:30 a.m. to 9:30 a.m.",
+        "where": "Medellín, El Poblado. Hosted by a fictional HR software community.",
+        "focus": "Breakfast roundtable for heads of people at tech and services companies.",
+        "cost": "Free; invitation requested through a form.",
+        "why": "A small room of decision-makers is a good setting for a direct conversation rather than a booth. (inference)",
+        "action": "Request an invitation today; confirm the date with the host before booking travel.",
+        "source": "A community newsletter, not the organizer's own page.",
+        "note": "The date comes from a newsletter. Confirm it with the host before travelling."
+      },
+      "es": {
+        "name": "Desayuno HR Tech Medellín",
+        "tags": [
+          "Presencial",
+          "Medellín",
+          "Con invitación"
+        ],
+        "when": "De 7:30 a. m. a 9:30 a. m.",
+        "where": "Medellín, El Poblado. Lo organiza una comunidad ficticia de software de RR. HH.",
+        "focus": "Mesa redonda con desayuno para líderes de personas de empresas de tecnología y servicios.",
+        "cost": "Gratis; la invitación se pide en un formulario.",
+        "why": "Un grupo pequeño de quienes deciden es mejor escenario para una conversación directa que un stand. (inferencia)",
+        "action": "Pedir la invitación hoy y confirmar la fecha con el anfitrión antes de viajar.",
+        "source": "Un boletín comunitario, no la página del organizador.",
+        "note": "La fecha viene de un boletín. Confírmala con el anfitrión antes de viajar."
+      }
+    },
+    {
+      "id": "mission-hackathon-agents-2026-12-05",
+      "region": "bay_area",
+      "category": "tech",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "url": "https://example.org/events/mission-hackathon-agents",
+      "verified": true,
+      "fit_score": 80,
+      "en": {
+        "name": "Mission Hackathon: Agents for Good",
+        "tags": [
+          "In person",
+          "San Francisco, CA",
+          "Application required"
+        ],
+        "when": "Saturday 9:00 a.m. to Sunday 5:00 p.m. Pacific",
+        "where": "San Francisco, CA, Mission District. Organized by a fictional nonprofit tech collective.",
+        "focus": "Weekend hackathon where teams of up to four build AI agents for nonprofits. Prizes total USD 10,000.",
+        "cost": "Free; participants apply and are selected.",
+        "why": "Two days with strong AI engineers; sponsoring a challenge puts our brand in front of every team. (inference)",
+        "action": "Ask about sponsoring a challenge before the application deadline.",
+        "source": "Organizer's official page, checked on the refresh date."
+      },
+      "es": {
+        "name": "Hackatón Mission: agentes con propósito",
+        "tags": [
+          "Presencial",
+          "San Francisco, CA",
+          "Con solicitud"
+        ],
+        "when": "Del sábado a las 9:00 a. m. al domingo a las 5:00 p. m., hora del Pacífico",
+        "where": "San Francisco, CA, barrio Mission. Organiza un colectivo tecnológico ficticio sin ánimo de lucro.",
+        "focus": "Hackatón de fin de semana en el que equipos de hasta cuatro personas construyen agentes de IA para ONG. Premios por USD 10.000.",
+        "cost": "Gratis; los participantes se postulan y son seleccionados.",
+        "why": "Dos días con ingenieros de IA sólidos; patrocinar un reto pone la marca frente a todos los equipos. (inferencia)",
+        "action": "Preguntar por el patrocinio de un reto antes del cierre de postulaciones.",
+        "source": "Página oficial del organizador, consultada en la fecha de actualización."
+      }
+    },
+    {
+      "id": "peninsula-ai-builders-night-2026-12-08",
+      "region": "bay_area",
+      "category": "tech",
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "url": "https://example.org/events/peninsula-ai-builders-night",
+      "verified": true,
+      "fit_score": 78,
+      "en": {
+        "name": "Peninsula AI Builders Night",
+        "tags": [
+          "In person",
+          "Palo Alto, CA",
+          "Free"
+        ],
+        "when": "6:30 p.m. to 9:30 p.m. Pacific",
+        "where": "Palo Alto, CA. Organized by a fictional AI builders community.",
+        "focus": "Lightning talks and demos from engineers building AI agents. About 150 attendees.",
+        "cost": "Free; RSVP required.",
+        "why": "Engineers building AI agents are the technical profile our labs test, and potential lab authors. (inference)",
+        "action": "RSVP now and submit a five-minute lightning talk on hands-on skills assessment.",
+        "source": "Organizer's official page, checked on the refresh date."
+      },
+      "es": {
+        "name": "Noche de AI Builders Peninsula",
+        "tags": [
+          "Presencial",
+          "Palo Alto, CA",
+          "Gratis"
+        ],
+        "when": "De 6:30 p. m. a 9:30 p. m., hora del Pacífico",
+        "where": "Palo Alto, CA. Organiza una comunidad ficticia de constructores de IA.",
+        "focus": "Charlas relámpago y demos de ingenieros que construyen agentes de IA. Unas 150 personas.",
+        "cost": "Gratis; requiere confirmar asistencia.",
+        "why": "Los ingenieros que construyen agentes de IA son el perfil técnico que evalúan nuestros labs, y posibles autores. (inferencia)",
+        "action": "Confirmar asistencia y proponer una charla relámpago de cinco minutos sobre evaluación práctica de habilidades.",
+        "source": "Página oficial del organizador, consultada en la fecha de actualización."
+      }
+    },
+    {
+      "id": "andes-people-forum-2026-12-09",
+      "region": "colombia",
+      "category": "hr",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "url": "https://example.org/events/andes-people-forum",
+      "verified": true,
+      "fit_score": 86,
+      "en": {
+        "name": "Andes People Forum",
+        "tags": [
+          "In person",
+          "Medellín"
+        ],
+        "when": "8:00 a.m. to 1:00 p.m.",
+        "where": "Medellín. Fictional venue: Aburrá Convention Hall. Organized by the Andean Talent Network.",
+        "focus": "Half-day forum for HR directors and talent-acquisition leads on skills-based hiring and internal mobility. About 250 attendees.",
+        "cost": "Free with registration; seats are limited.",
+        "why": "HR directors from mid-size and large employers in one room, talking about skills-based hiring, which is exactly the problem our assessments solve. (inference)",
+        "action": "Register this week and ask the organizers whether a 10-minute partner demo slot is still open.",
+        "source": "Organizer's event page, checked on the refresh date."
+      },
+      "es": {
+        "name": "Foro Andes de Personas",
+        "tags": [
+          "Presencial",
+          "Medellín"
+        ],
+        "when": "De 8:00 a. m. a 1:00 p. m.",
+        "where": "Medellín. Sede ficticia: Salón de Convenciones Aburrá. Organiza la Red Andina de Talento.",
+        "focus": "Foro de media jornada para directores de RR. HH. y líderes de selección sobre contratación por habilidades y movilidad interna. Unas 250 personas.",
+        "cost": "Gratis con inscripción; cupos limitados.",
+        "why": "Reúne a directores de RR. HH. de empresas medianas y grandes para hablar de contratación por habilidades, justo el problema que resuelven nuestras evaluaciones. (inferencia)",
+        "action": "Inscribirse esta semana y preguntar a los organizadores si aún hay un espacio de 10 minutos para demos de aliados.",
+        "source": "Página oficial del organizador, consultada en la fecha de actualización."
+      }
+    },
+    {
+      "id": "bay-people-ops-summit-2026-12-10",
+      "region": "bay_area",
+      "category": "hr",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "url": "https://example.org/events/bay-people-ops-summit",
+      "verified": true,
+      "fit_score": 83,
+      "en": {
+        "name": "Bay People Ops Summit",
+        "tags": [
+          "In person",
+          "San Francisco, CA"
+        ],
+        "when": "9:00 a.m. to 5:00 p.m. Pacific (3 hours later in Colombia)",
+        "where": "San Francisco, CA. Fictional venue: Embarcadero Hall.",
+        "focus": "One-day summit for people-operations and talent leaders at growth-stage companies. Tracks on hiring quality and AI in recruiting.",
+        "cost": "Paid; about USD 450. Startup discount available.",
+        "why": "Growth-stage talent leaders are actively changing how they screen candidates, and the AI-in-recruiting track matches our pitch. (inference)",
+        "action": "Buy one pass with the startup discount and book three meetings from the attendee app in advance.",
+        "source": "Organizer's official page, checked on the refresh date."
+      },
+      "es": {
+        "name": "Cumbre Bay People Ops",
+        "tags": [
+          "Presencial",
+          "San Francisco, CA"
+        ],
+        "when": "De 9:00 a. m. a 5:00 p. m., hora del Pacífico (3 horas más tarde en Colombia)",
+        "where": "San Francisco, CA. Sede ficticia: Embarcadero Hall.",
+        "focus": "Cumbre de un día para líderes de personas y talento de empresas en crecimiento. Líneas sobre calidad de contratación e IA en selección.",
+        "cost": "Pago; unos USD 450. Hay descuento para startups.",
+        "why": "Los líderes de talento de empresas en crecimiento están cambiando su forma de evaluar candidatos, y la línea de IA en selección coincide con nuestra propuesta. (inferencia)",
+        "action": "Comprar una entrada con descuento de startup y agendar tres reuniones por la app de asistentes.",
+        "source": "Página oficial del organizador, consultada en la fecha de actualización."
+      }
+    },
+    {
+      "id": "valle-dev-hack-night-2026-12-12",
+      "region": "colombia",
+      "category": "tech",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "url": "https://example.org/events/valle-dev-hack-night",
+      "verified": false,
+      "fit_score": 72,
+      "en": {
+        "name": "Valle Dev Hack Night",
+        "tags": [
+          "In person",
+          "Medellín",
+          "Free"
+        ],
+        "when": "5:00 p.m. to 11:00 p.m.",
+        "where": "Medellín. Venue to be announced. Organized by a fictional developer community.",
+        "focus": "Evening hackathon for developers and students building with AI APIs. Around 80 participants.",
+        "cost": "Free.",
+        "why": "A room full of developers and students who could become assessment authors or candidates. (inference)",
+        "action": "RSVP and bring two short challenge ideas; ask the organizers about offering a prize.",
+        "source": "A community events listing; the organizer page was not available.",
+        "note": "Venue and date come from a listing. Re-check the week before."
+      },
+      "es": {
+        "name": "Noche de Hackeo Valle Dev",
+        "tags": [
+          "Presencial",
+          "Medellín",
+          "Gratis"
+        ],
+        "when": "De 5:00 p. m. a 11:00 p. m.",
+        "where": "Medellín. Lugar por confirmar. Organiza una comunidad ficticia de desarrolladores.",
+        "focus": "Hackatón nocturno para desarrolladores y estudiantes que construyen con APIs de IA. Unas 80 personas.",
+        "cost": "Gratis.",
+        "why": "Un grupo de desarrolladores y estudiantes que podrían ser autores de evaluaciones o candidatos. (inferencia)",
+        "action": "Confirmar asistencia y llevar dos ideas de retos cortos; preguntar si se puede ofrecer un premio.",
+        "source": "Un listado comunitario de eventos; la página del organizador no estaba disponible.",
+        "note": "Lugar y fecha vienen de un listado. Verificar la semana anterior."
+      }
+    },
+    {
+      "id": "contact-center-ops-summit-2026-12-15",
+      "region": "colombia",
+      "category": "bpo",
+      "start": "2026-12-15",
+      "end": "2026-12-16",
+      "url": "https://example.org/events/contact-center-ops-summit",
+      "verified": true,
+      "fit_score": 81,
+      "en": {
+        "name": "Contact Center Ops Summit",
+        "tags": [
+          "In person",
+          "Bogotá",
+          "Sponsorship open"
+        ],
+        "when": "Two days, 8:00 a.m. to 6:00 p.m.",
+        "where": "Bogotá. Fictional venue: Northgate Expo Center. Organized by a fictional BPO industry association.",
+        "focus": "Operations, workforce-management and quality leaders from contact centers and BPOs. Expo floor plus talks on agent hiring and ramp time.",
+        "cost": "Paid; early-bird pass about USD 180. Sponsor packages on request.",
+        "why": "BPO operators hire agents at volume and care about time to productivity, a direct fit for screening assessments. Sponsorship gives a speaking slot. (inference)",
+        "action": "Ask for the sponsor prospectus by Friday; early-bird pricing ends ten days before the event.",
+        "source": "Organizer's official page, checked on the refresh date."
+      },
+      "es": {
+        "name": "Cumbre de Operaciones de Contact Center",
+        "tags": [
+          "Presencial",
+          "Bogotá",
+          "Patrocinio abierto"
+        ],
+        "when": "Dos días, de 8:00 a. m. a 6:00 p. m.",
+        "where": "Bogotá. Sede ficticia: Centro de Exposiciones Northgate. Organiza una asociación ficticia del sector BPO.",
+        "focus": "Líderes de operaciones, planeación de personal y calidad de contact centers y BPO. Muestra comercial y charlas sobre contratación de agentes y tiempo de entrenamiento.",
+        "cost": "Pago; entrada anticipada de unos USD 180. Paquetes de patrocinio a solicitud.",
+        "why": "Los BPO contratan agentes en volumen y les importa el tiempo hasta la productividad, un encaje directo con las evaluaciones de preselección. El patrocinio incluye una charla. (inferencia)",
+        "action": "Pedir el portafolio de patrocinio antes del viernes; la tarifa anticipada termina diez días antes del evento.",
+        "source": "Página oficial del organizador, consultada en la fecha de actualización."
+      }
+    },
+    {
+      "id": "bootcamp-demo-day-14-2026-12-18",
+      "region": "colombia",
+      "category": "tech",
+      "start": "2026-12-18",
+      "end": "2026-12-18",
+      "url": "https://example.org/events/bootcamp-demo-day-14",
+      "verified": true,
+      "fit_score": 77,
+      "en": {
+        "name": "Bootcamp Demo Day: Cohort 14",
+        "tags": [
+          "In person",
+          "Medellín",
+          "Free"
+        ],
+        "when": "3:00 p.m. to 7:00 p.m.",
+        "where": "Medellín. Hosted by a fictional coding bootcamp.",
+        "focus": "Graduating students present final projects to hiring partners. Hiring partners can book short interviews.",
+        "cost": "Free for hiring partners.",
+        "why": "Meet newly trained developers and the bootcamp's employer network in one afternoon. (inference)",
+        "action": "Register as a hiring partner and offer the bootcamp a free assessment pilot for its next cohort.",
+        "source": "Bootcamp's official events page, checked on the refresh date."
+      },
+      "es": {
+        "name": "Demo Day del bootcamp: cohorte 14",
+        "tags": [
+          "Presencial",
+          "Medellín",
+          "Gratis"
+        ],
+        "when": "De 3:00 p. m. a 7:00 p. m.",
+        "where": "Medellín. Lo organiza un bootcamp ficticio de programación.",
+        "focus": "Estudiantes que se gradúan presentan sus proyectos a empresas aliadas, que pueden agendar entrevistas cortas.",
+        "cost": "Gratis para empresas aliadas.",
+        "why": "Permite conocer en una tarde a desarrolladores recién formados y a la red de empleadores del bootcamp. (inferencia)",
+        "action": "Inscribirse como empresa aliada y ofrecer al bootcamp un piloto gratuito de evaluaciones para la próxima cohorte.",
+        "source": "Página oficial de eventos del bootcamp, consultada en la fecha de actualización."
+      }
+    },
+    {
+      "id": "talent-leaders-roundtable-2027-01-07",
+      "region": "bay_area",
+      "category": "hr",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "url": "https://example.org/events/talent-leaders-roundtable",
+      "verified": true,
+      "fit_score": 79,
+      "en": {
+        "name": "Talent Leaders Roundtable",
+        "tags": [
+          "In person",
+          "Palo Alto, CA",
+          "Application required"
+        ],
+        "when": "6:00 p.m. to 8:30 p.m. Pacific",
+        "where": "Palo Alto, CA. Hosted by a fictional VC firm's talent team.",
+        "focus": "Closed-door dinner for heads of talent at portfolio companies.",
+        "cost": "Free; attendance by application.",
+        "why": "A VC talent team can introduce us to many portfolio companies at once. (inference)",
+        "action": "Apply this week; mention the free pilot for portfolio companies.",
+        "source": "Host's official page, checked on the refresh date.",
+        "note": "Approval is not guaranteed."
+      },
+      "es": {
+        "name": "Mesa redonda de líderes de talento",
+        "tags": [
+          "Presencial",
+          "Palo Alto, CA",
+          "Con solicitud"
+        ],
+        "when": "De 6:00 p. m. a 8:30 p. m., hora del Pacífico",
+        "where": "Palo Alto, CA. La organiza el equipo de talento de un fondo de inversión ficticio.",
+        "focus": "Cena privada para líderes de talento de las empresas del portafolio.",
+        "cost": "Gratis; asistencia por solicitud.",
+        "why": "El equipo de talento de un fondo puede presentarnos a muchas empresas del portafolio a la vez. (inferencia)",
+        "action": "Enviar la solicitud esta semana y mencionar el piloto gratuito para empresas del portafolio.",
+        "source": "Página oficial del anfitrión, consultada en la fecha de actualización.",
+        "note": "La aprobación no está garantizada."
+      }
+    }
+  ]
+}
